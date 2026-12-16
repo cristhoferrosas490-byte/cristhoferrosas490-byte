@@ -1,81 +1,112 @@
-&#x20;\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:172554,100:0891B2&height=200&section=header&text=CRISTHOFER%20QUISPE&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20in%20Progress&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:09090F,50:172554,100:0891B2\&height=200\&section=header\&text=CRISTHOFER%20QUISPE\&fontSize=38\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Software%20Developer%20in%20Progress\&descAlignY=58\&descSize=16)" width="100%" /> \</p>
 
-\<h2 align="center">👋 ¡Hola! Soy Cristhofer Quispe\</h2>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:172554,100:06B6D4&height=220&section=header&text=CRISTHOFER%20QUISPE&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20IN%20PROGRESS&descAlignY=60&descSize=15" width="100%"/>
+</p>
 
-\<p align="center">   💻 Estudiante de Ingeniería de Software | 🚀 Desarrollador en formación \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Hola%2C+soy+Cristhofer+Quispe;Estudiante+de+Ingenier%C3%ADa+de+Software;Aprendiendo+y+construyendo+proyectos" />
+</p>
 
-\<p align="center">
-&#x20; 🇵🇪 Lima, Perú | 🎓 SENATI
-\</p>
+<h2 align="center">👨‍💻 SOBRE MÍ</h2>
 
----
+<p align="center">
+  <img src="./foto-perfil.jpg" width="180" alt="Foto de Cristhofer Quispe"/>
+</p>
 
-## 🧑‍💻 Sobre mí
+<p align="center">
+  💻 Estudiante de Ingeniería de Software<br/>
+  🎓 SENATI – Lima, Perú 🇵🇪<br/>
+  🚀 Desarrollador en formación
+</p>
 
-\<p align="center">
-&#x20; \<img src="./foto-perfil.jpg" width="150" alt="Fotografía de Cristhofer Quispe" />
-\</p>
-
-- 🎓 Estudiante de Ingeniería de Software en SENATI.
-- 🌐 Interesado en desarrollo web y backend.
-- 🏫 Desarrollé una interfaz web para un colegio.
-- 🗄️ Conocimientos básicos de MySQL y SQL.
-- 🤖 Utilizo herramientas de inteligencia artificial para aprender y resolver problemas.
-- 📚 Siempre aprendiendo nuevas tecnologías.
-- 🎯 Mi objetivo es crecer como desarrollador de software.
-
----
-
-## 🎓 Formación académica
-
-- 💻 **SENATI:** Ingeniería de Software.
-- 🇺🇸 **ICPNA:** Estudios de inglés – nivel básico.
+<p align="center">
+  Me interesa la programación, el desarrollo web, las bases de datos y la inteligencia artificial. Mi objetivo es convertir mis conocimientos en proyectos reales y seguir creciendo profesionalmente.
+</p>
 
 ---
 
-## ⚡ Mi Stack Tecnológico
+<h2 align="center">🛠️ TECNOLOGÍAS Y HERRAMIENTAS</h2>
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,java,php,mysql,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=html,css,js,java,php,mysql,git,github,vscode\&theme=dark)" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,php,mysql,git,github,vscode&theme=dark" />
+</p>
 
----
+<h2 align="center">🎓 FORMACIÓN</h2>
 
-## 🚀 Mis proyectos
-
-### 🏫 Sistema web educativo
-
-Desarrollo de una interfaz web para un colegio, con secciones organizadas para facilitar la navegación.
-
-### 🛍️ NovaWear
-
-Proyecto académico de tienda virtual con enfoque en desarrollo web y gestión de productos.
-
-### 📊 Predicción de ventas
-
-Proyecto académico orientado al análisis y predicción de ventas.
+<p align="center">
+  🎓 <b>SENATI</b> – Ingeniería de Software<br/>
+  🇺🇸 <b>ICPNA</b> – Inglés básico
+</p>
 
 ---
 
-## 📚 Actualmente aprendiendo
+<h2 align="center">🚀 PROYECTOS DESTACADOS</h2>
 
-- 🌐 Desarrollo web.
-- 🗄️ Bases de datos y SQL.
-- 💻 Programación backend.
-- 🤖 Inteligencia artificial aplicada al desarrollo.
+<table>
+<tr>
+<td width="50%" align="center">
+
+<h3>🏫 Sistema web educativo</h3>
+
+<img src="https://placehold.co/500x220/101827/22D3EE?text=EDUCATIONAL+WEB+SYSTEM" width="100%"/>
+
+<p>Desarrollo de una interfaz web para un colegio.</p>
+
+</td>
+<td width="50%" align="center">
+
+<h3>🛍️ NovaWear</h3>
+
+<img src="https://placehold.co/500x220/101827/22D3EE?text=NOVAWEAR+ECOMMERCE" width="100%"/>
+
+<p>Proyecto académico de tienda virtual.</p>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+<h3>📊 Predicción de ventas</h3>
+
+<img src="https://placehold.co/800x220/101827/22D3EE?text=SALES+PREDICTION+PROJECT" width="80%"/>
+
+<p>Proyecto académico de análisis y predicción de ventas.</p>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📬 Información de contacto
+<h2 align="center">📚 CONOCIMIENTOS</h2>
 
-\<p align="center">   \<a href="mailto\:cristhoferrosas490\@gmail.com">     \<img src="[https://img.shields.io/badge/CONTACTAR%20POR%20EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/CONTACTAR%20POR%20EMAIL-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-Básico-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS-Básico-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-Básico-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PHP-Básico-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-Básico-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-Básico-0891B2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-IA-7C3AED?style=for-the-badge"/>
+</p>
 
-\<p align="center">   📧 \*\*cristhoferrosas490\@gmail.com\*\* \</p>
+---
 
-\<p align="center">
-&#x20; 💡 Aprendiendo, creando y mejorando cada día.
-\</p>
+<h2 align="center">📬 CONTACTO</h2>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:172554,100:09090F&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0891B2,50:172554,100:09090F\&height=100\&section=footer)" width="100%" />
-\</p>
+<p align="center">
+  <a href="mailto:cristhoferrosas490@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-Contactarme-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/cristhoferrosas490-byte">
+    <img src="https://img.shields.io/badge/GITHUB-Mi_perfil-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  ⭐ APRENDIENDO · CREANDO · MEJORANDO ⭐
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:172554,100:080B16&height=120&section=footer" width="100%"/>
+</p>
